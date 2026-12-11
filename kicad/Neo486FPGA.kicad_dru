@@ -1,0 +1,15 @@
+(version 1)
+# Conservative JLCPCB limits that Board Setup > Constraints cannot express.
+# Figures from jlcpcb.com/capabilities/pcb-capabilities (multilayer, 1 oz), Dec 2026.
+
+(rule "JLC: plated pad annular ring"
+	(condition "A.Pad_Type == 'Through-hole'")
+	(constraint annular_width (min 0.2mm)))
+
+(rule "JLC: non-plated hole size"
+	(condition "A.Pad_Type == 'NPTH, mechanical'")
+	(constraint hole_size (min 0.5mm)))
+
+(rule "JLC: plated pad hole to other copper"
+	(condition "A.Pad_Type == 'Through-hole'")
+	(constraint hole_clearance (min 0.3mm)))

@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=TPD12S016PWR
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=24
+Version=3.1
+Released=2016-01-05 02:39:24
+Downloaded=2026-12-09 20:40:18
+3D=Y

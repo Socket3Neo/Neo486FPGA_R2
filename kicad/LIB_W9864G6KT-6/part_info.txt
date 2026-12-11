@@ -1,0 +1,9 @@
+Manufacturer=Winbond
+PartNumber=W9864G6KT-6
+PartCategory=Integrated Circuit
+PackageCategory=BGA
+PinCount=54
+Version=3.1
+Released=2023-04-04 09:49:12
+Downloaded=2026-12-09 19:44:48
+3D=Y

@@ -1,0 +1,9 @@
+Manufacturer=Winbond
+PartNumber=W9812G6KH-6
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=54
+Version=1.1
+Released=2021-11-13 05:30:01
+Downloaded=2026-12-09 19:55:31
+3D=Y
