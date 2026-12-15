@@ -6350,6 +6350,17 @@
 				(justify left top)
 			)
 		)
+		(property "LCSC" "C62379"
+			(at 120.65 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "54"
 			(uuid "c5943ea1-1a65-4938-8a38-a406e36ee5b8")
 		)
@@ -7272,6 +7283,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "LCSC" "C62379"
+			(at 184.15 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "54"

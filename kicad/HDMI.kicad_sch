@@ -3834,6 +3834,17 @@
 				(justify left top)
 			)
 		)
+		(property "LCSC" "C5240402"
+			(at 210.82 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "17"
 			(uuid "e9c6f16c-34e9-4895-b66c-9186659c921f")
 		)
@@ -5086,6 +5097,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "LCSC" "C201665"
+			(at 120.65 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "18"
