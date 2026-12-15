@@ -5,372 +5,6 @@
 	(uuid "6514858f-64fd-43ca-b44d-7c2b8af164ed")
 	(paper "A2")
 	(lib_symbols
-		(symbol "Connector:Micro_SD_Card"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at -16.51 15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Micro_SD_Card"
-				(at 16.51 15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Footprint" ""
-				(at 29.21 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/693072010801.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Micro SD Card Socket"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector SD microsd"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "microSD*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Micro_SD_Card_0_1"
-				(polyline
-					(pts
-						(xy -8.89 -11.43) (xy -8.89 8.89) (xy -1.27 8.89) (xy 2.54 12.7) (xy 3.81 12.7) (xy 3.81 11.43)
-						(xy 6.35 11.43) (xy 7.62 12.7) (xy 20.32 12.7) (xy 20.32 -11.43) (xy -8.89 -11.43)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -7.62 8.255)
-					(end -5.08 6.985)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 5.715)
-					(end -5.08 4.445)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 3.175)
-					(end -5.08 1.905)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 0.635)
-					(end -5.08 -0.635)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 -1.905)
-					(end -5.08 -3.175)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 -4.445)
-					(end -5.08 -5.715)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 -6.985)
-					(end -5.08 -8.255)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 -9.525)
-					(end -5.08 -10.795)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.51 12.7) (xy 16.51 13.97) (xy -19.05 13.97) (xy -19.05 -16.51) (xy 16.51 -16.51) (xy 16.51 -11.43)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Micro_SD_Card_1_1"
-				(pin bidirectional line
-					(at -22.86 7.62 0)
-					(length 3.81)
-					(name "DAT2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 5.08 0)
-					(length 3.81)
-					(name "DAT3/CD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -22.86 2.54 0)
-					(length 3.81)
-					(name "CMD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -22.86 0 0)
-					(length 3.81)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -22.86 -2.54 0)
-					(length 3.81)
-					(name "CLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -22.86 -5.08 0)
-					(length 3.81)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 -7.62 0)
-					(length 3.81)
-					(name "DAT0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 -10.16 0)
-					(length 3.81)
-					(name "DAT1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 -15.24 180)
-					(length 3.81)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:RJ45_Hanrun_HR911105A_Horizontal"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -7222,6 +6856,338 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "My_JLCPCB:TF-01A"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 1.524 21.082 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TF-01A"
+				(at 4.318 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "JLCPCB:TF-SMD_TF-01A"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/TF-01A/92334.html"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C91145"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C91145"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TF-01A_0_1"
+				(rectangle
+					(start -11.43 17.78)
+					(end 11.43 -10.16)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin bidirectional line
+					(at -13.97 13.97 0)
+					(length 2.54)
+					(name "DAT2(RSV)"
+						(effects
+							(font
+								(size 1.397 1.397)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -13.97 11.43 0)
+					(length 2.54)
+					(name "CDDAT3(CS)"
+						(effects
+							(font
+								(size 1.397 1.397)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -13.97 8.89 0)
+					(length 2.54)
+					(name "CMD(DI)"
+						(effects
+							(font
+								(size 1.397 1.397)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -13.97 6.35 0)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.397 1.397)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -13.97 3.81 0)
+					(length 2.54)
+					(name "CLK(SCLK)"
+						(effects
+							(font
+								(size 1.397 1.397)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -13.97 1.27 0)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.397 1.397)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -13.97 -1.27 0)
+					(length 2.54)
+					(name "DAT0(D0)"
+						(effects
+							(font
+								(size 1.397 1.397)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -13.97 -3.81 0)
+					(length 2.54)
+					(name "DAT1(RSV)"
+						(effects
+							(font
+								(size 1.397 1.397)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -13.97 -6.35 0)
+					(length 2.54)
+					(name "CD"
+						(effects
+							(font
+								(size 1.397 1.397)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 1.27 -17.78 90)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.397 1.397)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 3.81 -17.78 90)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.397 1.397)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 6.35 -17.78 90)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.397 1.397)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 8.89 -17.78 90)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.397 1.397)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3.3V"
 			(power global)
 			(pin_numbers
@@ -7497,6 +7463,16 @@
 		)
 		(uuid "686bea32-673a-4f7c-b59c-636dd228be46")
 	)
+	(text "CLKMUL"
+		(exclude_from_sim no)
+		(at 417.576 57.658 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "73a1f604-9bcb-430c-b389-2081835130fb")
+	)
 	(junction
 		(at 25.4 53.34)
 		(diameter 0)
@@ -7636,6 +7612,12 @@
 		(uuid "34c5b7a3-8cb5-4cdc-9065-0c172b82901f")
 	)
 	(junction
+		(at 314.96 361.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "350128ac-f324-4aa1-9354-db01ab2c6f7e")
+	)
+	(junction
 		(at 25.4 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7664,6 +7646,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4123a918-9f6e-48b3-b89d-861eaf12ebdb")
+	)
+	(junction
+		(at 317.5 361.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "42b1fc6d-7d80-495e-804c-c20d3ac70c23")
 	)
 	(junction
 		(at 50.8 116.84)
@@ -8050,6 +8038,12 @@
 		(uuid "dba7905c-3627-4ca3-80d6-0f9b03546552")
 	)
 	(junction
+		(at 312.42 361.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc2619f8-64f8-4582-b0ed-cbe132d10353")
+	)
+	(junction
 		(at 50.8 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8162,6 +8156,10 @@
 		(uuid "02f3536c-254b-4974-9769-1b84b94d9ba3")
 	)
 	(no_connect
+		(at 368.3 69.85)
+		(uuid "1ebf3af4-ad65-465f-a81c-ff904f978ca2")
+	)
+	(no_connect
 		(at 323.85 48.26)
 		(uuid "27105cc0-666b-4f12-9fac-2b6cd5a7b31d")
 	)
@@ -8170,28 +8168,72 @@
 		(uuid "38c39ed4-14a5-46ed-99a2-71013e721120")
 	)
 	(no_connect
+		(at 406.4 72.39)
+		(uuid "394b722f-f7ee-42b9-9800-a6270fa44973")
+	)
+	(no_connect
 		(at 256.54 57.15)
 		(uuid "3adcf397-8c07-401e-bfcf-58de8b05fdf7")
+	)
+	(no_connect
+		(at 406.4 74.93)
+		(uuid "54054e92-2996-4fac-8676-6a04fe9ed60e")
+	)
+	(no_connect
+		(at 368.3 82.55)
+		(uuid "553fa80f-9750-494e-a199-5bd03f180a65")
+	)
+	(no_connect
+		(at 406.4 67.31)
+		(uuid "5c5f75f8-d9c7-4e5d-be7b-80bbc4c42348")
 	)
 	(no_connect
 		(at 256.54 59.69)
 		(uuid "83123d9d-009d-4837-9c7d-78320f46414c")
 	)
 	(no_connect
+		(at 368.3 77.47)
+		(uuid "8ace650e-813d-49ce-ab32-0a194219cf24")
+	)
+	(no_connect
 		(at 368.3 57.15)
 		(uuid "8e96e705-b681-4154-8f04-0208b8785500")
+	)
+	(no_connect
+		(at 294.64 350.52)
+		(uuid "a9d4fb94-de41-4989-8cb5-cdf6e2c7c575")
 	)
 	(no_connect
 		(at 361.95 138.43)
 		(uuid "ac2c3a11-e155-4189-9e32-81888a60f89c")
 	)
 	(no_connect
+		(at 406.4 64.77)
+		(uuid "afc75955-b676-4599-b8fa-54d64df3cc23")
+	)
+	(no_connect
 		(at 220.98 45.72)
 		(uuid "b1d7219c-674f-4a33-98e3-bf6a3fa676f5")
 	)
 	(no_connect
+		(at 406.4 62.23)
+		(uuid "b82f4711-cbd6-47a0-863f-f707ed776839")
+	)
+	(no_connect
 		(at 368.3 80.01)
 		(uuid "c856906e-1a72-4393-a5c9-13700baf979e")
+	)
+	(no_connect
+		(at 389.89 359.41)
+		(uuid "ccb49f89-cb4f-4420-8711-b8a5620a0940")
+	)
+	(no_connect
+		(at 406.4 59.69)
+		(uuid "d2e7baf3-611f-4c16-b8ae-e42e94c53d50")
+	)
+	(no_connect
+		(at 406.4 69.85)
+		(uuid "f20532c3-1d2c-42e8-87d1-08d0624dce3e")
 	)
 	(wire
 		(pts
@@ -9255,6 +9297,16 @@
 	)
 	(wire
 		(pts
+			(xy 406.4 57.15) (xy 411.48 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "690a9d79-9306-4b88-b658-1aca53c70fd1")
+	)
+	(wire
+		(pts
 			(xy 50.8 88.9) (xy 50.8 91.44)
 		)
 		(stroke
@@ -9485,6 +9537,16 @@
 	)
 	(wire
 		(pts
+			(xy 314.96 361.95) (xy 317.5 361.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78349873-53b1-4a68-a82e-609161452c9b")
+	)
+	(wire
+		(pts
 			(xy 25.4 43.18) (xy 25.4 45.72)
 		)
 		(stroke
@@ -9632,6 +9694,16 @@
 			(type default)
 		)
 		(uuid "8437d298-5753-491a-a3a2-14bbb1abdb0d")
+	)
+	(wire
+		(pts
+			(xy 312.42 361.95) (xy 314.96 361.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "858748e1-dd77-4731-a758-8cff2ae478a6")
 	)
 	(wire
 		(pts
@@ -10465,6 +10537,16 @@
 	)
 	(wire
 		(pts
+			(xy 411.48 57.15) (xy 411.48 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc7d2b2e-7c5e-4c25-951f-eef1330d56d9")
+	)
+	(wire
+		(pts
 			(xy 285.75 80.01) (xy 290.83 80.01)
 		)
 		(stroke
@@ -10642,6 +10724,16 @@
 			(type default)
 		)
 		(uuid "da752724-4f6d-4bbe-bf6d-eb8b0f1cc5e4")
+	)
+	(wire
+		(pts
+			(xy 309.88 361.95) (xy 312.42 361.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db5aae99-dfe9-4c8f-a109-8767efbd70a3")
 	)
 	(wire
 		(pts
@@ -10852,16 +10944,6 @@
 			(type default)
 		)
 		(uuid "edeb1dd2-0ef6-4064-b9ec-265e9eebfcd6")
-	)
-	(wire
-		(pts
-			(xy 364.49 69.85) (xy 368.3 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eedffa8b-b642-4135-97f0-61da7750da73")
 	)
 	(wire
 		(pts
@@ -11992,30 +12074,6 @@
 		(uuid "58001cdb-cf84-4606-8b81-3838dc3c284e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 279.2572 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "RSVD"
-		(shape input)
-		(at 364.49 69.85 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "596651af-579b-4984-b6dd-0dd23258e526")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 356.6667 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13791,7 +13849,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "04b2906a-67a6-4421-87c8-01666f5ae000")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR03"
 			(at 69.85 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -13851,7 +13909,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR065")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -13869,7 +13927,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08601100-d4e6-4eea-8ab6-cb30735f3615")
-		(property "Reference" "#PWR0153"
+		(property "Reference" "#PWR047"
 			(at 525.78 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -13929,7 +13987,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0153")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -13947,7 +14005,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a6f6c41-9e6e-4638-bdc7-b47084dd41bc")
-		(property "Reference" "#PWR099"
+		(property "Reference" "#PWR021"
 			(at 87.63 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -14007,7 +14065,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR099")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -14025,7 +14083,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0bb205e2-1912-4733-9491-777db87aa27c")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR035"
 			(at 383.54 378.46 0)
 			(hide yes)
 			(show_name no)
@@ -14085,7 +14143,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR088")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -14103,7 +14161,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c11c9b3-4b51-4074-b11d-dabe0aa08dbe")
-		(property "Reference" "C53"
+		(property "Reference" "C15"
 			(at 497.84 303.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14321,7 +14379,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C53")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -14339,7 +14397,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "13d812ac-f742-4d2c-b99c-84466a50b889")
-		(property "Reference" "#PWR0154"
+		(property "Reference" "#PWR033"
 			(at 365.76 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -14399,7 +14457,135 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0154")
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "My_JLCPCB:TF-01A")
+		(at 308.61 344.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "19df0b9e-af73-4067-813c-8291fa500a72")
+		(property "Reference" "U2"
+			(at 321.31 339.0899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TF-01A"
+			(at 321.31 341.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "JLCPCB:TF-SMD_TF-01A"
+			(at 308.61 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/TF-01A/92334.html"
+			(at 306.324 344.043 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 308.61 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C91145"
+			(at 308.61 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "4dbb540c-6b00-4a8c-b35c-0ca9c8625992")
+		)
+		(pin "7"
+			(uuid "f69c8279-07ee-4422-9065-013c417b34d4")
+		)
+		(pin "12"
+			(uuid "ca10de61-71a5-4944-876c-693d2534a3d9")
+		)
+		(pin "9"
+			(uuid "3bc49f2a-1b1b-4a73-bc92-ace6aa4e3c34")
+		)
+		(pin "10"
+			(uuid "873123c5-3aa8-4d13-b985-fffdfefc8075")
+		)
+		(pin "4"
+			(uuid "fca798bf-71ee-4c90-93c9-6ddc2cc03502")
+		)
+		(pin "13"
+			(uuid "e44a5e51-1cff-4c4b-b41d-c6fd1b0f2253")
+		)
+		(pin "11"
+			(uuid "02da67c8-628f-476e-a6ab-ad61cf225cee")
+		)
+		(pin "6"
+			(uuid "cb11c291-3f03-4725-a182-14043dc658cd")
+		)
+		(pin "1"
+			(uuid "d728d6a2-bc04-4eab-9312-c6f45e05bda0")
+		)
+		(pin "8"
+			(uuid "c46d32e6-39d3-483e-abb7-3deead122e37")
+		)
+		(pin "2"
+			(uuid "d9d17600-7748-45ba-b394-ebdaa91b29bb")
+		)
+		(pin "5"
+			(uuid "16f6b2ab-c996-4cfd-9e25-2ce7e258c099")
+		)
+		(instances
+			(project "Neo486FPGA"
+				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -14417,7 +14603,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1bb699cf-1e1b-4e9a-8fbb-b18cf9e9ab71")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR026"
 			(at 96.52 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -14477,7 +14663,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR094")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -14571,7 +14757,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "24c38ce7-aba4-4178-a3a7-601b207c4729")
-		(property "Reference" "R60"
+		(property "Reference" "R3"
 			(at 382.27 311.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14635,7 +14821,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "R60")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -14653,7 +14839,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "25a9ccc2-9f2a-4f61-8b65-2ca866ab44e4")
-		(property "Reference" "#PWR0144"
+		(property "Reference" "#PWR041"
 			(at 430.53 320.04 0)
 			(hide yes)
 			(show_name no)
@@ -14713,7 +14899,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0144")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -14731,7 +14917,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2ded54c5-a964-4aef-9b5c-b1acdce24f2b")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR028"
 			(at 96.52 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -14791,7 +14977,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0102")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -14809,7 +14995,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2f648fff-8283-4100-a6ac-25a79004a959")
-		(property "Reference" "#PWR0213"
+		(property "Reference" "#PWR034"
 			(at 379.73 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -14869,7 +15055,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0213")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -14887,7 +15073,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "311a9790-9296-45f3-91a0-96d0c23b0e7d")
-		(property "Reference" "#PWR0152"
+		(property "Reference" "#PWR043"
 			(at 454.66 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -14947,7 +15133,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0152")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -14965,7 +15151,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34ed5e4c-eb70-43d9-a4f1-460613b72b5f")
-		(property "Reference" "J3"
+		(property "Reference" "J4"
 			(at 76.708 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15024,7 +15210,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "J3")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -15042,7 +15228,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "360f0af2-3a98-4714-bfc5-5852578f638c")
-		(property "Reference" "C50"
+		(property "Reference" "C14"
 			(at 433.07 307.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15260,7 +15446,89 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C50")
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 411.48 50.8 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "37580d27-d153-49fe-beca-a20d4c374e0c")
+		(property "Reference" "R5"
+			(at 414.02 49.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0"
+			(at 414.02 52.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 410.464 50.546 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 411.48 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 411.48 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bfea028d-8ec7-4ab0-9de5-1eea6b8cf81c")
+		)
+		(pin "1"
+			(uuid "0e81bb54-df73-465f-a0f5-41316de62176")
+		)
+		(instances
+			(project "Neo486FPGA"
+				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -15354,7 +15622,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d96a732-1b2e-4de8-b064-257b3cf79087")
-		(property "Reference" "#PWR0148"
+		(property "Reference" "#PWR037"
 			(at 394.97 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -15414,7 +15682,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0148")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -15432,7 +15700,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3eb33399-0f0f-41d8-8f58-32bd39d66cb2")
-		(property "Reference" "J4"
+		(property "Reference" "J5"
 			(at 76.454 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15491,7 +15759,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "J4")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -15509,7 +15777,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3f110961-9ccf-487d-92b7-e3180ee363d8")
-		(property "Reference" "#PWR0149"
+		(property "Reference" "#PWR038"
 			(at 405.13 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -15569,7 +15837,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0149")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -15587,7 +15855,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4251e19a-17d5-4dc8-959d-2e86ed99e961")
-		(property "Reference" "C32"
+		(property "Reference" "C9"
 			(at 90.17 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15805,7 +16073,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C32")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -15823,7 +16091,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4301e9ec-3c34-4ee4-ab4b-c86305cbe8f2")
-		(property "Reference" "C15"
+		(property "Reference" "C7"
 			(at 90.17 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16041,7 +16309,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C15")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -16059,7 +16327,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45308bec-1bc4-48c3-bd5c-8931853c2656")
-		(property "Reference" "#PWR096"
+		(property "Reference" "#PWR08"
 			(at 69.85 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -16119,7 +16387,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR096")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -16838,7 +17106,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "477049c9-92fa-43bb-a498-1c7ee8954526")
-		(property "Reference" "#PWR0147"
+		(property "Reference" "#PWR036"
 			(at 394.97 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -16898,7 +17166,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0147")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -16916,7 +17184,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4801baf4-3b8b-4011-9eb1-fdc527f5359b")
-		(property "Reference" "R39"
+		(property "Reference" "R4"
 			(at 386.08 367.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16980,7 +17248,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "R39")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -16998,7 +17266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4818ec6e-7050-4bfa-8f5a-3cedb8316391")
-		(property "Reference" "C52"
+		(property "Reference" "C13"
 			(at 397.51 294.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17216,7 +17484,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C52")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -17234,7 +17502,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a645f18-54dc-4c9b-8db0-fa03c9c3f8ee")
-		(property "Reference" "J13"
+		(property "Reference" "J7"
 			(at 511.81 317.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17351,7 +17619,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "J13")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -17369,7 +17637,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4cad20fa-93ee-4441-860a-6ec59e60b9ec")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR016"
 			(at 86.36 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -17429,7 +17697,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR04")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -17447,7 +17715,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ce75a3f-a127-4ded-b63b-184700352d60")
-		(property "Reference" "C30"
+		(property "Reference" "C3"
 			(at 72.39 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17665,7 +17933,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C30")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -17683,7 +17951,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ea591af-d636-4377-8eb1-5acd93c9fc91")
-		(property "Reference" "J2"
+		(property "Reference" "J3"
 			(at 76.454 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17742,7 +18010,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "J2")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -17760,7 +18028,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4f3fb2ef-4a8b-445b-80ee-340d1a5e4563")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR020"
 			(at 87.63 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -17820,7 +18088,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR083")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -19242,7 +19510,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "634ffe66-63fa-456c-8930-94acc4947b2e")
-		(property "Reference" "R32"
+		(property "Reference" "R6"
 			(at 434.34 355.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19306,7 +19574,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "R32")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -19324,7 +19592,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6351a80c-7393-4854-b875-c2c9edf1e5e3")
-		(property "Reference" "#PWR0182"
+		(property "Reference" "#PWR029"
 			(at 292.1 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -19384,7 +19652,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0182")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -19402,7 +19670,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63920c4d-0b7d-4ff3-b84c-be0950e04b67")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR048"
 			(at 533.4 356.87 0)
 			(hide yes)
 			(show_name no)
@@ -19462,7 +19730,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR086")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -19480,7 +19748,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6545ad77-d779-49ff-a3c9-19609770da44")
-		(property "Reference" "C16"
+		(property "Reference" "C10"
 			(at 99.06 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19698,7 +19966,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C16")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -19716,7 +19984,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67159220-4389-426c-8db2-e54a470080b9")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR010"
 			(at 78.74 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -19776,7 +20044,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR041")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -19794,7 +20062,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68954fe9-031a-40cb-b6a6-e55b3f33187d")
-		(property "Reference" "R61"
+		(property "Reference" "R1"
 			(at 365.76 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19858,7 +20126,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "R61")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -19876,7 +20144,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a082685-e76b-4b54-8037-e5f3d33431b4")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR015"
 			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -19936,7 +20204,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR011")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -20030,7 +20298,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "71dbe072-2961-4c35-968d-587e3e67e3cb")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR06"
 			(at 69.85 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -20090,7 +20358,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR075")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -20108,7 +20376,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7512f80d-b088-45cb-896f-7952de526a8d")
-		(property "Reference" "C33"
+		(property "Reference" "C12"
 			(at 99.06 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20326,7 +20594,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C33")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -20344,7 +20612,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7737904c-6429-436a-abdd-5d9789dc4626")
-		(property "Reference" "R33"
+		(property "Reference" "R7"
 			(at 452.12 311.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20408,7 +20676,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "R33")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -20502,7 +20770,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d7e5e28-9bca-4613-be89-f1d6b7fd5431")
-		(property "Reference" "C54"
+		(property "Reference" "C17"
 			(at 528.32 342.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20720,7 +20988,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C54")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -20738,7 +21006,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80517e32-a921-421a-a23a-73c4c044a6a0")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR024"
 			(at 96.52 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -20798,7 +21066,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR043")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -20816,7 +21084,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80d3c6f2-b582-477e-9b5d-c4e2529fc53b")
-		(property "Reference" "C51"
+		(property "Reference" "C16"
 			(at 508 303.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21034,7 +21302,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C51")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -21052,7 +21320,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "81810e18-5075-45d8-b6b9-a3c3a06a63f8")
-		(property "Reference" "C14"
+		(property "Reference" "C4"
 			(at 81.28 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21270,7 +21538,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C14")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -21288,7 +21556,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "859b1fbb-c431-4e76-bd17-c7f00a777683")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR025"
 			(at 96.52 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -21348,7 +21616,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR093")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -21366,7 +21634,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "85bc7629-def5-4349-99c6-8deaabbacf3f")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR09"
 			(at 78.74 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -21426,7 +21694,85 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR067")
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 411.48 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8863d548-5d8e-41bd-8624-e4412a95ac10")
+		(property "Reference" "#PWR040"
+			(at 411.48 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 411.48 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 411.48 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 411.48 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 411.48 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0319c1f9-e916-4675-9bf1-a9eb70b88776")
+		)
+		(instances
+			(project "Neo486FPGA"
+				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -21444,7 +21790,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a02d63a-7fc8-4351-b780-454672010073")
-		(property "Reference" "#PWR0151"
+		(property "Reference" "#PWR044"
 			(at 495.3 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -21504,7 +21850,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0151")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -21522,7 +21868,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a479dec-5eb0-4c37-9926-5611138f09ed")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR04"
 			(at 69.85 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -21582,7 +21928,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR040")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -21600,7 +21946,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "901130d0-2df8-4f5a-8724-80d10b51b28a")
-		(property "Reference" "R36"
+		(property "Reference" "R10"
 			(at 482.6 311.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21664,7 +22010,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "R36")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -21760,7 +22106,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9adbebaf-0a65-4dbe-9537-daef78857f61")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR030"
 			(at 292.1 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -21820,7 +22166,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR054")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -21838,7 +22184,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c53a4dc-fb40-4916-a12f-cf716ca0fd85")
-		(property "Reference" "R34"
+		(property "Reference" "R8"
 			(at 462.28 311.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21902,7 +22248,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "R34")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -21920,7 +22266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d1bee5b-0c83-4c87-9ada-47e8e3c8ce54")
-		(property "Reference" "#PWR0150"
+		(property "Reference" "#PWR046"
 			(at 520.7 347.98 0)
 			(hide yes)
 			(show_name no)
@@ -21980,7 +22326,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0150")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -21998,7 +22344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d8e5779-c04c-4f30-a3d9-e18da6a43b56")
-		(property "Reference" "R40"
+		(property "Reference" "R2"
 			(at 375.92 367.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22062,7 +22408,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "R40")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -22080,7 +22426,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a7a1b0a8-91cf-4d59-8dd7-88a312e11a43")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR042"
 			(at 431.8 367.03 0)
 			(hide yes)
 			(show_name no)
@@ -22140,7 +22486,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR085")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -22158,7 +22504,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa7ce223-d9de-4e4c-aea3-4b9ef52dac6b")
-		(property "Reference" "J5"
+		(property "Reference" "J6"
 			(at 76.708 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22217,7 +22563,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "J5")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -22235,7 +22581,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab7c8c4e-2f42-4be7-970e-436cb77f2b04")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR05"
 			(at 69.85 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -22295,7 +22641,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR073")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -22313,7 +22659,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "acba7da0-2ddd-4014-93e9-c4b1202a43c4")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR019"
 			(at 87.63 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -22373,7 +22719,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR081")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -23169,7 +23515,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9fca358-c2ba-4611-b002-1d884346873d")
-		(property "Reference" "U5"
+		(property "Reference" "U3"
 			(at 412.3533 367.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23303,7 +23649,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "U5")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -23341,7 +23687,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_JLCPCB:FB_0603"
 			(at 469.9 292.862 90)
 			(hide yes)
 			(show_name no)
@@ -23401,7 +23747,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bedaa480-86f7-4dbf-a61a-ebd65d8fe56c")
-		(property "Reference" "C26"
+		(property "Reference" "C2"
 			(at 72.39 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23619,7 +23965,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C26")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -23637,7 +23983,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c706b97e-fb24-4101-af25-1bd5766d93f3")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR01"
 			(at 25.4 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -23697,7 +24043,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR010")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -23715,7 +24061,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c71eae8e-3eba-4161-871f-14ca1f863631")
-		(property "Reference" "C31"
+		(property "Reference" "C6"
 			(at 81.28 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23933,7 +24279,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C31")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -24652,7 +24998,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb980d37-c877-4265-a698-be9935a1d956")
-		(property "Reference" "J6"
+		(property "Reference" "J2"
 			(at 76.454 45.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24711,7 +25057,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "J6")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -24729,7 +25075,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc7e8df5-65a3-4c15-984f-d9f15c518e38")
-		(property "Reference" "C29"
+		(property "Reference" "C11"
 			(at 99.06 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24947,7 +25293,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C29")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -24965,7 +25311,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cecaed27-d81e-45da-9296-978e427e203c")
-		(property "Reference" "#PWR0218"
+		(property "Reference" "#PWR032"
 			(at 356.87 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -25025,108 +25371,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0218")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Micro_SD_Card")
-		(at 317.5 337.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cf4a3294-c9fd-4493-9b8d-8df06575712b")
-		(property "Reference" "J9"
-			(at 318.135 318.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Micro_SD_Card"
-			(at 318.135 321.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Card:microSD_HC_Wuerth_693072010801"
-			(at 346.71 330.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/693072010801.pdf"
-			(at 317.5 337.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Micro SD Card Socket"
-			(at 317.5 337.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "8"
-			(uuid "3c9905db-7de3-44b2-ab7e-bffdfda0f4a9")
-		)
-		(pin "7"
-			(uuid "4122709a-64a2-4e43-ba61-7e17319b8a9c")
-		)
-		(pin "6"
-			(uuid "a24eaab8-4df2-429d-aff5-138789a5b476")
-		)
-		(pin "9"
-			(uuid "a9bd2936-0611-4ae1-9f3b-ade190e7733a")
-		)
-		(pin "5"
-			(uuid "fa7a91d7-046e-4924-86be-24514f38e585")
-		)
-		(pin "4"
-			(uuid "a2bb4277-99b5-46bc-9de5-7097c599fcdd")
-		)
-		(pin "3"
-			(uuid "cff9a78d-9d32-4b50-83a7-0c5d56421c18")
-		)
-		(pin "2"
-			(uuid "d9d14f24-d7c4-4056-970c-59e36c76f5bb")
-		)
-		(pin "1"
-			(uuid "6c936abf-e98d-47cc-96ac-9c2c5c6a11f4")
-		)
-		(instances
-			(project "Neo486FPGA"
-				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "J9")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -25144,7 +25389,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf61632d-6d84-4de2-91a1-10e6c5831fda")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR012"
 			(at 78.74 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -25204,7 +25449,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR079")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -25222,7 +25467,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf95a78c-3288-488b-94df-b12a51ead88c")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR018"
 			(at 87.63 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -25282,7 +25527,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR042")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -25300,7 +25545,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d1812848-0f71-4377-81e5-92830e56bd7c")
-		(property "Reference" "C28"
+		(property "Reference" "C8"
 			(at 90.17 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25518,7 +25763,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C28")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -25526,7 +25771,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 337.82 353.06 0)
+		(at 317.5 361.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25536,8 +25781,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d38cc230-e0aa-4cfc-8761-6b8f9f624c0d")
-		(property "Reference" "#PWR053"
-			(at 337.82 359.41 0)
+		(property "Reference" "#PWR031"
+			(at 317.5 368.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25548,7 +25793,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 337.82 358.14 0)
+			(at 317.5 367.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25558,7 +25803,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 337.82 353.06 0)
+			(at 317.5 361.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25569,7 +25814,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 337.82 353.06 0)
+			(at 317.5 361.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25580,7 +25825,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 337.82 353.06 0)
+			(at 317.5 361.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25596,7 +25841,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR053")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -25614,7 +25859,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d4bb0136-9a89-465d-be7e-2395e13bad5a")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR017"
 			(at 87.63 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -25674,7 +25919,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR069")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -25692,7 +25937,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d54f435d-30a8-4fd2-b09f-ed546819b50d")
-		(property "Reference" "R37"
+		(property "Reference" "R11"
 			(at 535.94 345.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25756,7 +26001,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "R37")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -25774,7 +26019,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d737c9ee-498a-4189-8c42-54f344277001")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR039"
 			(at 410.21 373.38 0)
 			(hide yes)
 			(show_name no)
@@ -25834,7 +26079,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR048")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -25852,7 +26097,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da6b52a0-cc42-4293-bc2d-79d57d8281a4")
-		(property "Reference" "R38"
+		(property "Reference" "R12"
 			(at 544.83 308.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25916,7 +26161,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "R38")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -25934,7 +26179,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dbea065c-ba4e-40bc-bb45-7933b6f1f53c")
-		(property "Reference" "C13"
+		(property "Reference" "C1"
 			(at 72.39 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26152,7 +26397,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C13")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -26170,7 +26415,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e37e4c54-09c9-4742-ba54-c11d6653af67")
-		(property "Reference" "R35"
+		(property "Reference" "R9"
 			(at 472.44 311.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26234,7 +26479,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "R35")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -26252,7 +26497,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e89a66f6-14f6-49dc-9505-c44766b9fdde")
-		(property "Reference" "#PWR098"
+		(property "Reference" "#PWR014"
 			(at 78.74 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -26312,7 +26557,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR098")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -26330,7 +26575,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8cece8c-f5fe-4615-8496-4cfd6828cd79")
-		(property "Reference" "#PWR0216"
+		(property "Reference" "#PWR049"
 			(at 542.29 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -26390,7 +26635,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0216")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -26408,7 +26653,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea4452d4-c03f-43b7-ad8a-c855414c18b2")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR011"
 			(at 78.74 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -26468,7 +26713,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR077")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -26486,7 +26731,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed776761-ce7e-4627-b3a5-55fc6a3773b1")
-		(property "Reference" "#PWR0100"
+		(property "Reference" "#PWR022"
 			(at 87.63 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -26546,7 +26791,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0100")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -26564,7 +26809,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f266de1e-c785-45f8-95a9-2460e53b2060")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR027"
 			(at 96.52 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -26624,7 +26869,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0101")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -26642,7 +26887,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f5acebe4-2d7d-4883-b593-43d2f44bc303")
-		(property "Reference" "C27"
+		(property "Reference" "C5"
 			(at 81.28 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26860,7 +27105,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "C27")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -26878,7 +27123,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f89773cb-caed-4d65-b92d-be3a77a9fedb")
-		(property "Reference" "#PWR097"
+		(property "Reference" "#PWR013"
 			(at 78.74 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -26938,7 +27183,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR097")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -26956,7 +27201,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc924c2a-2b9c-4594-af1b-9ef123115d87")
-		(property "Reference" "#PWR0146"
+		(property "Reference" "#PWR045"
 			(at 505.46 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -27016,7 +27261,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR0146")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -27034,7 +27279,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd4a0536-6bce-4ca9-bea4-bc0037662b3c")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR023"
 			(at 96.52 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -27094,7 +27339,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR071")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -27112,7 +27357,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff9981f8-36d9-4758-8a80-5e558574132d")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR07"
 			(at 69.85 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -27172,7 +27417,7 @@
 		(instances
 			(project "Neo486FPGA"
 				(path "/6514858f-64fd-43ca-b44d-7c2b8af164ed"
-					(reference "#PWR095")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
