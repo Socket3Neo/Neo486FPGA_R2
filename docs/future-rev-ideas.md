@@ -101,6 +101,48 @@ Open questions for this pairing:
 - Can GW1N user logic rewrite its internal flash for self-update (unverified)?
 - Where the video framebuffer lives.
 
+## Dual-processor 486
+
+Idea: two 486s on one shared CPU bus, with the FPGA acting as bus arbiter and
+as the APIC. Real dual-486 machines were built this way around the Intel
+82489DX external APIC. Everything in this section is from memory; check the
+pin-level details against the AMD datasheet.
+
+What the 486 provides:
+
+- Bus sharing through `HOLD`/`HLDA` and `BOFF#`, with `BREQ` as the request to
+  the arbiter. The arbiter must not switch owners while `LOCK#` is asserted.
+- Cache invalidation through `AHOLD` and `EADS#`: when one CPU writes memory,
+  the FPGA invalidates that line in the other CPU's internal cache. Both caches
+  must stay in write-through mode (the default).
+- No on-chip APIC, so the local APICs and the I/O APIC all live in the FPGA.
+
+What the FPGA has to do:
+
+- Per-CPU local APIC at `FEE00000h`, answered according to which CPU owns the
+  bus.
+- Separate `INTR` and `NMI` per CPU, supplying the vector in that CPU's
+  interrupt-acknowledge cycle.
+- Second-CPU startup: the 486 has no `INIT` pin, so an INIT message becomes a
+  pulse on the second CPU's `RESET`. The BIOS must tell boot CPU from second
+  CPU at the reset vector.
+- About 12 extra pins for the per-CPU signals: `RESET`, `INTR`, `NMI`, `HOLD`,
+  `HLDA`, `BOFF#`, `AHOLD`, `EADS#`, `BREQ`, `FERR#`, `IGNNE#`, `A20M#`.
+
+Catches:
+
+- Scaling: one bus cycle at a time and a small internal cache, so expect
+  roughly 1.3-1.5x on two CPUs.
+- Software: DOS uses one CPU. Needs an OS that supports the Intel MP
+  specification with an 82489DX-style APIC: Windows NT 3.5-4.0, OS/2 SMP, or an
+  older Linux kernel (486 support was removed in Linux 6.15).
+- BIOS: custom firmware to build the MP table and start the second CPU.
+- Board: a second 208-pin QFP doubles bus loading and trace length, and adds
+  roughly 0.7 A at 3.3 V.
+
+Alternative: a separate bus per CPU into the FPGA. No handover delay and easier
+snoop timing, but about 100 more pins.
+
 ## Current leaning
 
 A single GW2A-LV18PG484 (or the LV55 if logic is short) is simpler than two
